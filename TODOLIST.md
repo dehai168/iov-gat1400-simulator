@@ -9,7 +9,7 @@
 - [x] 初始化 C# / WinForms / .NET 8 工程
 - [x] 编译通过并可启动界面
 - [x] `--self-test` 验证上下级注册 / 保活 / 过车上报 / 目录查询
-- [ ] 新建同名 public GitHub 仓库并推送
+- [x] 新建同名 public GitHub 仓库并推送：https://github.com/dehai168/iov-gat1400-simulator
 
 ## P0 运行角色与连接
 
